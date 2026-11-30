@@ -2462,9 +2462,9 @@
             ""
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1、IF项目测试debug，制定恒流源温漂异常debug测试方案，同时理论分析与仿真确定异常原因\n2、IF项目版图修改check\n3、DAC项目OWI测试板准备",
+          "problems": "无",
+          "nextPlan": "1、排查IF项目测试问题，逐一闭环\n2、1299论文测试"
         },
         {
           "year": "2026",
@@ -9409,9 +9409,9 @@
             ""
           ],
           "monthlyPlan": "EXP NC 环路Debug与实现",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1. ISICAS presentation PPT \n2. 两个积分器级联EXP NC LOOP的Case\n1) 开APS，Coservative 和 moderate 仿真结果没有区别\n2) 不开APS, 只用Specture，一晚上只跑了2%，太慢了\n3) 将第一级积分器的输入电流减小5倍，积分器输出RST效果更好，系统仿真精度85dB->90dB,但继续减小电流至10%没有进一步提升",
+          "problems": "需要从传递函数和RST精度角度继续debug？",
+          "nextPlan": "继续debug目前的理想电路，找出限制EXP精度提升限制的根本原因"
         },
         {
           "year": "2026",
@@ -12080,9 +12080,9 @@
             ""
           ],
           "monthlyPlan": "",
-          "completed": "",
+          "completed": "1.20MHz论文收尾并提交\n2.OP HD2 MC后仿trans排查\n3.IDAC注入点添加扰动，重点关注",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.针对IDAC1注入扰动时影响大的问题进行严肃分析\n可能是问题关键；看看能不能注入噪声而不是单tone，细化\n2.噪底模拟PDN网络的简单仿真，用R/L/C\n3.恶意修改OP单边finger，观察PSRR"
         },
         {
           "year": "2026",
@@ -14751,9 +14751,9 @@
             ""
           ],
           "monthlyPlan": "1..EEG AFE论文",
-          "completed": "",
+          "completed": "1.完成论文整体初稿",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.继续修改论文"
         },
         {
           "year": "2026",
@@ -20093,9 +20093,9 @@
             ""
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1.PCB数字输出改到子板上\n2.FLASH改版图",
+          "problems": "无",
+          "nextPlan": "1.PCB投板\n2.FLASH版图完成"
         },
         {
           "year": "2026",
@@ -22723,9 +22723,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "1.TS科研：\n①前端杂波问题\n②补偿模块完善\n③ADC电路翻新+开关替换+性能仿真\n④辅助电路（CLK_GEN、IBANK、数字滤波器……）；\n⑤CORE电路核心仿真（温度误差、噪声、功耗……）\n2.BMS BG后仿、TS信号链联仿",
-          "completed": "",
+          "completed": "1.618 BG测试，发现如下问题：\n①高温上电复位后寄存器状态不正常，BG起不来\n②有一颗芯片的BG NF开启后输出持续线性升高到1.4V左右\n③芯片上电后，复位释放前存在大电流\n2.完成了一颗芯片的温漂测试，温漂达到3ppm/℃（-40~85℃）",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.解决测试遇到的问题\n2.继续温漂测试，golden值测试"
         },
         {
           "year": "2026",
@@ -22764,9 +22764,9 @@
             ""
           ],
           "monthlyPlan": "1.TS科研：\n①前端杂波问题\n②补偿模块完善\n③ADC电路翻新+开关替换+性能仿真\n④辅助电路（CLK_GEN、IBANK、数字滤波器……）；\n⑤CORE电路核心仿真（温度误差、噪声、功耗……）\n2.BMS BG后仿、TS信号链联仿",
-          "completed": "",
+          "completed": "1.高温上电复位问题已解决（由于efuse的FAVDD悬空导致复位后寄存器值不正常），BG高温上电也一并解决\n2.完成了第二颗芯片的温漂测试，温漂达到3.6ppm/℃（-55℃~105℃）\n3.大电流问题和NF还在debug中",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.继续让618那边批量测试温漂数据和golden值情况\n2.BMS整理BG后仿，规格书\n3.TS科研继续"
         },
         {
           "year": "2026",
@@ -25435,9 +25435,9 @@
             ""
           ],
           "monthlyPlan": "CH7001版图后仿+HW项目",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1.SDM顶层版图 时钟占空比和IBIAS的PVT变化 不影响性能\n2.GM-C放大器噪声和线性度性能，线性度可达90dB，但是噪声水平仅有4.5bit",
+          "problems": "1.GM-C放大器噪声水平很差，需要定位原因",
+          "nextPlan": "1.GM-C放大器噪声性能优化\n2.同步学习类似方法的论文\n3.搭建噪声抵消方案的测试平台"
         },
         {
           "year": "2026",
@@ -28065,9 +28065,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "1、推进7001项目\n2、推进HW项目",
-          "completed": "",
+          "completed": "1、MRC完成FP、版图连线及后仿真，目前性能符合要求（Fix）\n2、查找LDO版图及电路问题，目前仍未解决",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1、待伟宇哥完成顶层版图后一起查LDO版图问题\n2、硕士开题"
         },
         {
           "year": "2026",
@@ -28106,9 +28106,9 @@
             ""
           ],
           "monthlyPlan": "1、推进7001项目\n2、推进HW项目",
-          "completed": "",
+          "completed": "1、LDO问题基本锁定，由于次级点寄生电容导致次级点靠近主极点，环路增益在高频下快速下降导致PSRR同步快速下降\n2、查找16bitNy DAC文献资料，总结硕士开题可行方向\n3、7001项目技术文档总结（负责的模块的仿真结果总结）\n4、总结提PEX流程并形成文档",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1、和老师讨论选题可行性后，撰写开题报告并提交\n2、维护项目电路（待命）\n3、继续阅读DAC相关文献"
         },
         {
           "year": "2026",
@@ -30777,9 +30777,9 @@
             ""
           ],
           "monthlyPlan": "CH7001后仿与版图+BCI AFE",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1. 学习SAR ADC的相关基础知识(90%)，目前已完成的内容包括异步全差分结构、比较器&逻辑模块&CDAC、顶板/底板采样、冗余及其数字校正；\n2. 7001项目准备进行技术文档的撰写(LRC模块)",
+          "problems": "暂无",
+          "nextPlan": "1. 完成7001项目中LRC模块的技术文档撰写；\n2. 补齐SAR ADC中剩余部分的知识，包括PVT、亚稳态、外围电路等；\n3. 完成学习后计划使用“底板采样+1位冗余”设计一款100MS/s, 10Bit分辨率的SAR ADC"
         },
         {
           "year": "2026",
@@ -33660,5 +33660,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-11-25T04:52:41.289Z"
+  "syncedAt": "2026-11-30T03:20:45.469Z"
 }
