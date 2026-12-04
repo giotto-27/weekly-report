@@ -22805,9 +22805,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "1.TS科研：\n①前端杂波问题\n②补偿模块完善\n③ADC电路翻新+开关替换+性能仿真\n④辅助电路（CLK_GEN、IBANK、数字滤波器……）；\n⑤CORE电路核心仿真（温度误差、噪声、功耗……）\n2.BMS BG后仿、TS信号链联仿",
-          "completed": "",
+          "completed": "1.完成硕士开题报告和PPT\n2.BMS BG后仿完善（温漂/绝对值校准、功耗、噪声、EN切换建立时间、上电）",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.完成BMS BG规格报告\n2.TS继续优化电路\n3.IF BG批量测试监督"
         },
         {
           "year": "2026",
@@ -33489,7 +33489,7 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
+          "completed": "1.整理DAC部分，低压转换电路，高压电平转换电路，驱动级电路，电流源开关电路等\n2.整理论文中方案的结果，以表格形式呈现\n3.学习mismatch的原因，分析架构中可能会出现的mismatch\n4.整理高压管部分",
           "problems": "",
           "nextPlan": ""
         },
@@ -33660,5 +33660,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-01T10:44:45.474Z"
+  "syncedAt": "2026-12-04T10:59:59.859Z"
 }
