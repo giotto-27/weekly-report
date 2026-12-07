@@ -2503,9 +2503,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1、DAC项目owi测试板设计并投板\n2、IF项目目前已完成测试闭环，预计下周版图完成并流片\n3、脑计划项目启动PPT准备",
+          "problems": "无",
+          "nextPlan": "1、跟进DAC芯片回片测试\n2、DAC项目OWI测试上位机设计\n3、脑计划项目启动会ppt完善"
         },
         {
           "year": "2026",
@@ -9450,9 +9450,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "EXP NC 环路Debug与实现",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1. 两积分器级联EXP NC LOOP：Conservative下扫描INT1电流及RST开关Ron，系统精度达到97–98dB，Ron=100Ω时仍可达到。\n2. 将ELD补偿移至后端，减小积分器输出摆幅，改善RST后初值建立。\n3. 对比ELD前/后端补偿并扫描cmin：100aF时精度分别为95/92dB，1fF时为93/90dB。",
+          "problems": "小cmin时仿真中断，增大cmin后可完成，但精度下降。",
+          "nextPlan": "继续debug时钟、cmin及ELD后端补偿，复现98dB精度，再推进真实OP/IDAC验证。"
         },
         {
           "year": "2026",
@@ -12121,9 +12121,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
+          "completed": "IDAC1注入的分析细化\n1.谐波根源：VBCP/VBCN的传递\n2.VBP/VBN片外加电容的对比\n3.无输入时，注入抖动的MASH情况\n4.将注入单tone信号改变为注入宽带noise\n5.注入noise情况下，模拟测试时改变输入摆幅，输入频率，及其对HD2的影响\n\n额外的：\n1.IDAC2/DVDD注入抖动 检查敏感度\n2.R/L/C模拟emx抽取PDN，区别不大",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.向测试现象进一步靠近：仍有HD2没法说明\npost COREL3+注入noise+power emx+bond\npost COREL3+注入noise+power emx+bond+MC\n2.找人开会看目前得到的结果"
         },
         {
           "year": "2026",
@@ -20134,9 +20134,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "FLASH各子模块版图完成",
+          "problems": "无",
+          "nextPlan": "1.FLASH版图顶层连接\n2.RA进版图"
         },
         {
           "year": "2026",
@@ -28147,9 +28147,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "1、推进7001项目\n2、推进HW项目",
-          "completed": "",
+          "completed": "1、完成开题报告提交\n2、初步制定DAC设计架构",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1、matlab进行系统级建模验证方案可行性"
         },
         {
           "year": "2026",
@@ -33660,5 +33660,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-04T10:59:59.859Z"
+  "syncedAt": "2026-12-07T03:21:09.840Z"
 }
