@@ -25476,9 +25476,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "CH7001版图后仿+HW项目",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1.SDM版图 +REF BUFF仿真\n2.分析GM-C放大器噪声来源",
+          "problems": "-",
+          "nextPlan": "1.规划1012顶层架构，分配时序和接口\n2.CHOP RA做好第一版，完善仿真"
         },
         {
           "year": "2026",
@@ -30818,9 +30818,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "CH7001后仿与版图+BCI AFE",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1. 学习SAR ADC的相关基础知识(100%)，包括全差分异步SAR ADC的系统结构与模块搭建、顶板/底板采样、桥接电容技术、冗余设计与前台校准策略；\n2. 7001项目准备进行技术文档的撰写(LRC模块)",
+          "problems": "暂无",
+          "nextPlan": "1. 开通实验室服务器账号后，着手搭建50MS/s, 10Bit分辨率的底板采样、1位冗余设计的SAR ADC；\n2. 完成7001项目中LRC模块的技术文档撰写"
         },
         {
           "year": "2026",
@@ -33660,5 +33660,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-07T03:21:09.840Z"
+  "syncedAt": "2026-12-07T09:43:26.821Z"
 }
