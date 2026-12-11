@@ -12162,9 +12162,9 @@
             ""
           ],
           "monthlyPlan": "",
-          "completed": "",
+          "completed": "1.感觉IDAC1注入量级可能不对，排查所有注入点，找出共4处敏感点\n2.后仿coreL3 MC，试图在仿真层面验证HD2和噪底随输入频率增高的变化\n3.和xinyu讨论相关现象：噪底问题电流镜处未加电容，注入电流方案，HD2源自ISI，DFE filter滤除ISI",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.修改电流板PCB，快速验证复测\n2.研究DFE filter"
         },
         {
           "year": "2026",
@@ -33660,5 +33660,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-07T09:43:26.821Z"
+  "syncedAt": "2026-12-11T11:31:56.485Z"
 }
