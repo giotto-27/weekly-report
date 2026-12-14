@@ -2544,9 +2544,9 @@
             ""
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1、IF项目根据618最新BG输入输出方案作调整，当前版图已结束，待最后一起check流片\n2、完成华科专项PPT\n3、1299测试完成",
+          "problems": "无",
+          "nextPlan": "准备1299改版设计"
         },
         {
           "year": "2026",
@@ -9490,10 +9490,10 @@
             "",
             ""
           ],
-          "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "monthlyPlan": "EXP NC 环路真实电路实现",
+          "completed": "1. ELD后端补偿+真实运放，Fs由600M降至400M，系统精度由93dB提升至96dB。\n2. 扫描RST时间及ELD，增加RST_cycle无明显提升，ELD=0.65Ts时精度达到94.8dB。\n3. 基于400M电路，仅RC换真94.71dB，仅IDAC换真96.74dB。\n4. 仅SW换真，sw_fin=2、4、8时，系统精度分别为93.93、96.56、97.49dB。",
+          "problems": "RC换真后系统精度下降1.29dB，全部器件换真后能否维持95dB以上精度仍需验证。",
+          "nextPlan": "1. RC、SW、IDAC全部换真仿真。\n2. SAR+SC NC 真实电路实现"
         },
         {
           "year": "2026",
@@ -9531,7 +9531,7 @@
             "#F4F5F8",
             "#F4F5F8"
           ],
-          "monthlyPlan": "",
+          "monthlyPlan": "EXP NC 环路真实电路实现",
           "completed": "",
           "problems": "",
           "nextPlan": ""
@@ -9572,7 +9572,7 @@
             "",
             ""
           ],
-          "monthlyPlan": "",
+          "monthlyPlan": "EXP NC 环路真实电路实现",
           "completed": "",
           "problems": "",
           "nextPlan": ""
@@ -9613,7 +9613,7 @@
             "#F4F5F8",
             "#F4F5F8"
           ],
-          "monthlyPlan": "",
+          "monthlyPlan": "EXP NC 环路真实电路实现",
           "completed": "",
           "problems": "",
           "nextPlan": ""
@@ -20175,9 +20175,9 @@
             ""
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "Flash版图整体完成",
+          "problems": "无",
+          "nextPlan": "推进RA版图"
         },
         {
           "year": "2026",
@@ -28187,10 +28187,10 @@
             "",
             ""
           ],
-          "monthlyPlan": "",
-          "completed": "",
+          "monthlyPlan": "1、推进7001项目\n2、推进HW项目\n3、推进高精度DAC毕设课题",
+          "completed": "1、完成matlab系统级建模，该高精度DAC校准方案初步可行",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1、探索AI系统化设计电路流程，目前已打通本地spice+matlab+python+Klayout电路设计方案的初步流程，后面待接入服务器后验证可行性\n2、推进毕设模块设计-TIA"
         },
         {
           "year": "2026",
@@ -28228,7 +28228,7 @@
             "#F4F5F8",
             "#F4F5F8"
           ],
-          "monthlyPlan": "",
+          "monthlyPlan": "1、推进7001项目\n2、推进HW项目\n3、推进高精度DAC毕设课题",
           "completed": "",
           "problems": "",
           "nextPlan": ""
@@ -28269,7 +28269,7 @@
             "",
             ""
           ],
-          "monthlyPlan": "",
+          "monthlyPlan": "1、推进7001项目\n2、推进HW项目\n3、推进高精度DAC毕设课题",
           "completed": "",
           "problems": "",
           "nextPlan": ""
@@ -28310,7 +28310,7 @@
             "#F4F5F8",
             "#F4F5F8"
           ],
-          "monthlyPlan": "",
+          "monthlyPlan": "1、推进7001项目\n2、推进HW项目\n3、推进高精度DAC毕设课题",
           "completed": "",
           "problems": "",
           "nextPlan": ""
@@ -33660,5 +33660,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-11T11:31:56.485Z"
+  "syncedAt": "2026-12-14T09:58:01.662Z"
 }
