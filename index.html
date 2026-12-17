@@ -116,18 +116,17 @@ function defaultWeekIndex(weeks){
   });
   return best;
 }
+const peopleGroups=[
+  {label:'工程师/博士',names:['丁英龙','潘羽涵','金逸辰','罗荣亮','吴宁远','王思逸','刘畅']},
+  {label:'硕士/本科',names:['陈翰文','张鑫','罗森','武昊延','宁一婧','黄健昆','何志辛']}
+];
+const visibleNames=new Set(peopleGroups.flatMap(group=>group.names));
 function renderPeople(){
-  const prev=state.person;
-  if(!state.people.some(p=>p.id===prev))state.person=state.people[0]?.id||'';
-  const groups=[
-    {label:'工程师/博士',names:['丁英龙','潘羽涵','金逸辰','罗荣亮','吴宁远','王思逸','丁维贤','陈建兴','刘畅']},
-    {label:'硕士/本科',names:['陈翰文','张鑫','罗森','武昊延','宁一婧','黄健昆','何志辛']}
-  ];
   const subscripts={
     '潘羽涵':6,'金逸辰':3,'罗荣亮':2,'吴宁远':2,'王思逸':1,'刘畅':0,
     '陈翰文':2,'罗森':1,'张鑫':2,'武昊延':1,'黄健昆':0,'宁一婧':1,'何志辛':0
   };
-  els.peopleButtons.innerHTML=groups.map(group=>{
+  els.peopleButtons.innerHTML=peopleGroups.map(group=>{
     const people=group.names.map(name=>state.people.find(p=>p.name.trim()===name)).filter(Boolean);
     const buttons=people.map(p=>{
       const name=p.name.trim();
@@ -162,7 +161,7 @@ function renderWeek(){const w=state.weeks[state.weekIndex];if(!w){['completed','
   els.attendanceSummary.textContent='绿色 = 出勤 · 灰色 = 周末/节假日 · 红色 = 请假';
 }
 function setPerson(personId='',keepWeek=false){
-  const people=state.data?.people||[];
+  const people=(state.data?.people||[]).filter(p=>visibleNames.has(p.name.trim()));
   const person=people.find(p=>p.id===personId)||people[0];
   state.people=people.map(({id,name})=>({id,name}));
   state.person=person?.id||'';
