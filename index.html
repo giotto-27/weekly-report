@@ -121,11 +121,20 @@ function renderPeople(){
   if(!state.people.some(p=>p.id===prev))state.person=state.people[0]?.id||'';
   const groups=[
     {label:'工程师/博士',names:['丁英龙','潘羽涵','金逸辰','罗荣亮','吴宁远','王思逸','丁维贤','陈建兴','刘畅']},
-    {label:'硕士/本科',names:['陈翰文','罗森','张鑫','武昊延','黄健昆','宁一婧','何志辛']}
+    {label:'硕士/本科',names:['陈翰文','张鑫','罗森','武昊延','宁一婧','黄健昆','何志辛']}
   ];
+  const subscripts={
+    '潘羽涵':6,'金逸辰':3,'罗荣亮':2,'吴宁远':2,'王思逸':1,'刘畅':0,
+    '陈翰文':2,'罗森':1,'张鑫':2,'武昊延':1,'黄健昆':0,'宁一婧':1,'何志辛':0
+  };
   els.peopleButtons.innerHTML=groups.map(group=>{
     const people=group.names.map(name=>state.people.find(p=>p.name.trim()===name)).filter(Boolean);
-    const buttons=people.map(p=>`<button type="button" class="person-btn${p.id===state.person?' active':''}" data-person-id="${e(p.id)}">${e(p.name.trim())}</button>`).join('');
+    const buttons=people.map(p=>{
+      const name=p.name.trim();
+      const number=subscripts[name];
+      const subscript=number===undefined?'':`<sub>${number}</sub>`;
+      return `<button type="button" class="person-btn${p.id===state.person?' active':''}" data-person-id="${e(p.id)}"><span>${e(name)}${subscript}</span></button>`;
+    }).join('');
     return `<div class="people-group" role="group" aria-label="${e(group.label)}"><span class="people-group-label">${e(group.label)}</span><div class="people-buttons">${buttons}</div></div>`;
   }).join('');
 }
