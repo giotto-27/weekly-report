@@ -2585,9 +2585,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1、IF项目流片前最后check完成并完成对应修改，待出数据流片\n2、1299已明确改版项，准备开始1299迭代工作\n3、DAC项目的owi测试板已经焊接完成",
+          "problems": "无",
+          "nextPlan": "1、单独测试DAC的owi测试板\n2、1299改版设计"
         },
         {
           "year": "2026",
@@ -9532,9 +9532,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "EXP NC 环路真实电路实现",
-          "completed": "",
+          "completed": "在Typhoon服务器用codex辅助搭建了EXP NC理想环路和SC实现的EXP NC环路，包含真实适配400MHz系统的SAR ADC。并用100mV DC输入验证时序和功能正确性",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "将EXP NC环路和系统联仿并换真SW和C"
         },
         {
           "year": "2026",
@@ -12203,9 +12203,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
+          "completed": "1.28nm新rule重新抽取对比，仿真\n2.新howland电流版PCB绘制，还差一点",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.新howland电流板收尾+投板+确认当前主板\n2.研究DFE filter和数字解决HD2方案"
         },
         {
           "year": "2026",
@@ -14874,9 +14874,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
+          "completed": "1.确认刺激端板方案的可行性\n2.整理英龙反馈的论文数据和图表，目前整理好初成电数据外的论文稿，已翻译成英文并根据SCIS输出一版\n3.制作DAC PPT",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.继续验证芯片技术路线可行性\n2.修改论文"
         },
         {
           "year": "2026",
@@ -20216,9 +20216,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "电路迁移，走通AI辅助设计/版图流程",
+          "problems": "仿真资源较少，后仿比较慢",
+          "nextPlan": "1.RA版图\n2.开始测试"
         },
         {
           "year": "2026",
@@ -22845,7 +22845,7 @@
             "",
             ""
           ],
-          "monthlyPlan": "1.TS科研——模块进一步完善（CLK_GEN、IBANK、数字滤波器……）；CORE电路核心仿真、工艺替换、系统顶层、版图、后仿",
+          "monthlyPlan": "1.TS科研——进一步完善模块（前端、ADC、高阶补偿模块、CLK_GEN、IBANK、数字滤波器……）；CORE电路核心仿真、工艺替换、系统顶层、版图、后仿\n2.BMS BG&TS模块维护\n3.IFC BG测试收集数据",
           "completed": "1.完成BMS BG和TS规格书\n2.正在进行自研TS的模块整理",
           "problems": "",
           "nextPlan": "1.自研TS的感温前端验证NF效果\n2.ADC部分模块继续整理，重点整理INT1"
@@ -22886,10 +22886,10 @@
             "#F4F5F8",
             "#F4F5F8"
           ],
-          "monthlyPlan": "1.TS科研——模块进一步完善（CLK_GEN、IBANK、数字滤波器……）；CORE电路核心仿真、工艺替换、系统顶层、版图、后仿",
-          "completed": "",
+          "monthlyPlan": "1.TS科研——进一步完善模块（前端、ADC、高阶补偿模块、CLK_GEN、IBANK、数字滤波器……）；CORE电路核心仿真、工艺替换、系统顶层、版图、后仿\n2.BMS BG&TS模块维护\n3.IFC BG测试收集数据",
+          "completed": "1.感温前端的陷波器设计出了一些稳定性bug，已解决，主要涉及到陷波器设计的原理，调整了斩波频率和陷波器频率\n2.电路存在一些MOS的body电位接错，已完成检查，将body电位修改",
           "problems": "",
-          "nextPlan": ""
+          "nextPlan": "1.感温前端提高斩波频率+增加陷波器后的MC仿真效果，波动是否减小，需要继续仿真验证\n2.ADC模块优化&整理"
         },
         {
           "year": "2026",
@@ -22927,7 +22927,7 @@
             "",
             ""
           ],
-          "monthlyPlan": "1.TS科研——模块进一步完善（CLK_GEN、IBANK、数字滤波器……）；CORE电路核心仿真、工艺替换、系统顶层、版图、后仿",
+          "monthlyPlan": "1.TS科研——进一步完善模块（前端、ADC、高阶补偿模块、CLK_GEN、IBANK、数字滤波器……）；CORE电路核心仿真、工艺替换、系统顶层、版图、后仿\n2.BMS BG&TS模块维护\n3.IFC BG测试收集数据",
           "completed": "",
           "problems": "",
           "nextPlan": ""
@@ -22968,7 +22968,7 @@
             "#F4F5F8",
             "#F4F5F8"
           ],
-          "monthlyPlan": "1.TS科研——模块进一步完善（CLK_GEN、IBANK、数字滤波器……）；CORE电路核心仿真、工艺替换、系统顶层、版图、后仿",
+          "monthlyPlan": "1.TS科研——进一步完善模块（前端、ADC、高阶补偿模块、CLK_GEN、IBANK、数字滤波器……）；CORE电路核心仿真、工艺替换、系统顶层、版图、后仿\n2.BMS BG&TS模块维护\n3.IFC BG测试收集数据",
           "completed": "",
           "problems": "",
           "nextPlan": ""
@@ -25558,9 +25558,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1.跑通张鑫的本地SPICE流程，并且在cadence spectre中验证\n2.使用AI辅助设计class AB斩波OPAMP，原理图和设计文档完备且可读性很强",
+          "problems": "-",
+          "nextPlan": "1.尝试通过AI设计去尝试一些idea\n2.等待宁远整理好4858反向电路，做拆解然后准备华为汇报"
         },
         {
           "year": "2026",
@@ -28229,9 +28229,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "1、推进7001项目\n2、推进HW项目\n3、推进高精度DAC毕设课题",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1、优化电路设计流程可靠性及仿真速度\n并且理论上我们可以在本地进行芯片老化验证（之前在virtuoso未发现该功能，但是工艺PDK里是有这一部分信息的）\n2、DAC毕设完成TIA晶体级电路设计，待AI服务器开放进行virtuoso验证",
+          "problems": "1、目前经过宁远初步测试，本地化设计流程可以大幅度提升仿真及优化速度（给定架构），且virtuoso结果与本地基本一致。但经过筛查发现设计可靠性依旧有很大改进空间（属于软件Bug，可修复）",
+          "nextPlan": "1、继续推进流程可靠性仿真及仿真速度"
         },
         {
           "year": "2026",
@@ -30900,9 +30900,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "SAR ADC+CH7001技术文档+BCI AFE文献阅读",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "1. 建立实验室服务器账号，已进行10bit 50M SAR ADC中自举开关部分的搭建与仿真；\n2. 完成CH7001项目中LRC模块的完整技术文档的撰写；\n3. 阅读ADS1299的数据手册以及BCI博士论文中采集端板级电路系统的设计部分",
+          "problems": "暂无",
+          "nextPlan": "1. 继续搭建并自主完成10bit 50MS/s SAR ADC的电路仿真；\n2. 阅读浙江大学BCI论文中采集端板级电路与系统部分的具体内容"
         },
         {
           "year": "2026",
@@ -38913,9 +38913,9 @@
             "#F4F5F8"
           ],
           "monthlyPlan": "",
-          "completed": "",
-          "problems": "",
-          "nextPlan": ""
+          "completed": "一，与沈老师组文章比较，SAR-DS架构的潜在优势在于：1，SAR-DS利用连续时间比较器和DS架构，也可以起到避免亚稳态的效果 2，在同样保证8bit精度的同时，可以尝试在更高的速度运行（可以达到1.25G采样率，需要每个delay cell延迟时间在15ps左右）。3,相同分辨率下，对于功耗如果能利用校准算法放松对连续时间比较器的设计要求，则可能实现更低功耗。                                                                   二，优化了delay cell设计，在不同PVT条件下，每个delay cell可以实现小于15ps的延迟                 三，设计了初版连续时间比较器，在250uW功耗下，实现了约193ps传递延迟和37.7dB总增益，500次瞬态噪声仿真得到过零时间抖动约为1.245ps，等效噪声为292uVRMS(0.083LSB)                                  四，CDAC寄生电容负端始终接地，正端寄生电容和比较器输入对寄生电容会改变粗细级的有效总电容，改变残差传递系数，同时改变DS量化步长，引入级间增益误差。后续可通过数字校准解决",
+          "problems": "一，连续时间比较器使能信号的控制时序设计，比较器的输出为延迟链的LATCH信号，需要保证即能在延迟链开始时比较器内部信号建立好，又要避免错误触发LATCH阻止延迟链条传播。                    二，DS单级延迟仅为15ps，实际波形与理想阶梯信号有区别，需要验证是否会造成非线性",
+          "nextPlan": "一，验证、优化连续时间比较器在不同PVT条件下的延迟时间/增益/噪声/失调，需要保证失调加延时对应的delay cell数量在所有PVT条件下小于20，把等效的噪声大小加到理想模型里观察对动态性能的影响，对数字校准算法的影响                                                                      二，控制器使能信号的时序设计                             三，仿真15ps的delay cell建立的斜坡是否会对线性度有影响，但是应该不会有很大影响，因为ASSCC文章同样使用28nm工艺，每个delay cell数量也在十几ps。"
         },
         {
           "year": "2026",
@@ -41544,8 +41544,8 @@
           ],
           "monthlyPlan": "",
           "completed": "调通单片机测信号生成，开始构建噪声测试框架",
-          "problems": "运放炸了",
-          "nextPlan": ""
+          "problems": "",
+          "nextPlan": "拿到ADC后构建噪声测试框架"
         },
         {
           "year": "2026",
@@ -41673,5 +41673,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-16T09:47:39.929Z"
+  "syncedAt": "2026-12-21T01:10:47.821Z"
 }
